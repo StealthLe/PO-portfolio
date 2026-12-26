@@ -1,6 +1,6 @@
 -- ============================================================================
 -- RKO SME Digital Onboarding — Product Analytics SQL Pack
--- Контекст: синтетическая аналитическая схема («Банк N», PostgreSQL / ClickHouse ANSI SQL)
+-- Контекст: модельная аналитическая схема («Банк N», PostgreSQL / ClickHouse ANSI SQL)
 -- Таблицы DWH:
 --   rko_applications (app_id, client_hash_id, inn_hash, channel, tariff_code,
 --                     status, kyc_decision, created_at, reserved_at, signed_at, activated_d14_at)

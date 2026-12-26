@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """
-A/B Experimentation & Sample-Size Engine (SME RKO Fintech — "Bank N")
-Синтетический расчётный модуль PO-портфолио (без реальных данных банка):
-1) Расчёт размера выборки на вариант (двусторонний z-тест долей, alpha=0.05, power=0.80/0.90).
-2) Воспроизводимая Монте-Карло симуляция 2 экспериментов (seed=42) для демонстрации
-   расчёта Lift, 95% ДИ, p-value, SRM-проверки, Guardrail-метрик и PO-решения.
+Расчёт размера выборки и оценка результатов A/B-экспериментов (РКО МСБ, «Банк N»).
+Модельный расчёт (без данных реального банка):
+1) Расчёт размера выборки на вариант (двусторонний z-тест двух долей, alpha=0.05, power=0.80/0.90).
+2) Воспроизводимая симуляция трёх экспериментов (seed=42) для расчёта Lift, 95% ДИ, p-value, SRM и Guardrails.
 """
 import csv
 import math
@@ -72,7 +71,7 @@ def eval_proportion_ab(n_a: int, x_a: int, n_b: int, x_b: int, alpha: float = 0.
 def main():
     # 1. Sample-size design matrix (CSV #1)
     design_rows = []
-    # Exp-1: Витрина + калькулятор РКО (baseline CR визит->заявка = 20.0%, дневной трафик 125 визитов/день)
+    # Exp-1: Витрина + калькулятор РКО (базовая CR визит->заявка = 20.0%, дневной трафик 125 визитов/день)
     for mde_pp in [4.0, 6.0, 8.0, 10.0]:
         mde = mde_pp / 100.0
         n80 = sample_size_two_proportions(0.20, mde, 0.05, 0.80)
@@ -90,7 +89,7 @@ def main():
             days80,
             n90,
         ])
-    # Exp-2: In-app триггер апсейла "Старт" -> "Бизнес" (baseline CR апсейла за 30 дн = 12.0%, поток 55/день)
+    # Exp-2: In-app триггер апсейла "Старт" -> "Бизнес" (базовая CR апсейла за 30 дн = 12.0%, поток 55/день)
     for mde_pp in [3.0, 5.0, 7.0, 9.0]:
         mde = mde_pp / 100.0
         n80 = sample_size_two_proportions(0.12, mde, 0.05, 0.80)
@@ -112,13 +111,13 @@ def main():
     with open(os.path.join(OUT_DIR, "ab_experiments_design.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow([
-            "Эксперимент", "Primary Metric", "Baseline", "MDE (абс. / отн.)",
+            "Эксперимент", "Primary Metric", "База", "MDE (абс. / отн.)",
             "Уровень значимости", "Мощность (1-beta)", "Выборка на вариант (80%)",
             "Итого выборка (2 варианта)", "Длительность (дней при плане трафика)", "Выборка на вариант (90%)"
         ])
         w.writerows(design_rows)
 
-    # 2. Reproducible synthetic simulation (seed=42) for portfolio demonstration (CSV #2)
+    # 2. Воспроизводимая модельная симуляция (seed=42) для трёх экспериментов (CSV #2)
     rng = random.Random(42)
 
     # Exp-1 simulation: 50/50 split, N_A = 1750, N_B = 1750 (14 days @ 250/day)
@@ -151,8 +150,8 @@ def main():
     ch2 = eval_proportion_ab(n2_a, ch2_a, n2_b, ch2_b)
     act2 = eval_proportion_ab(n2_a, act2_a, n2_b, act2_b)
 
-    # Exp-3 (negative example — honest PO discipline: DON'T ship tests that hurt core flow!)
-    # Exp-3: Поп-ап допродажи эквайринга сразу на экране резерва счёта (отвлекает и роняет подписание)
+    # Exp-3 (отрицательный результат — откат из-за просадки основного шага воронки)
+    # Exp-3: Баннер эквайринга на экране резерва счёта (отвлекает и снижает подписание)
     n3_a, n3_b = 1200, 1200
     x3_a = sum(1 for _ in range(n3_a) if rng.random() < 0.680)  # базовый CR резерв -> подписание
     x3_b = sum(1 for _ in range(n3_b) if rng.random() < 0.600)  # просадка -8.0 п.п.
