@@ -7,10 +7,11 @@
 ```bash
 cd tools
 npm install
-npm run build      # собирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf
+npm run build      # собирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Jira_sandbox_FitAtletic.pdf
 npm run build:k2   # только K2_product_case.pdf
 npm run build:k3   # только K3_po_case.pdf
 npm run build:k4   # только K4_po_case.pdf
+npm run build:jira # только artifacts/jira-sandbox/Jira_sandbox_FitAtletic.pdf
 ```
 
 Шрифты: DejaVu Sans (пакет `dejavu-fonts-ttf`) — полная поддержка кириллицы и символов `₽`, `→`, `≤`, `≥`.

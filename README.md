@@ -27,7 +27,10 @@
 | **[К1 · Операционный контекст](cases/k1-operating-context/)** | Доменный фундамент банка (4 контура) · стейкхолдеры · quality gates · «пилот → данные → масштаб» | Реально: **20 → 4 FTE** без потери качества, **40/63 → топ-15** за 2 мес (краткий фон) | [MD](cases/k1-operating-context/K1_context.md) |
 
 ### 3. Артефакты PO (Proof)
-- [artifacts/jira-sandbox/](artifacts/jira-sandbox/) — **Jira Sandbox «Запуск ФитАтлетик»** (Epic → User Stories + AC → приоритизация RICE/MoSCoW → Sprint → Burndown + скриншоты). *Статус: запланировано следующей задачей — закрывает Scrum/PO-процесс артефактами без фейкового стажа.*
+- **[Jira Sandbox «ФитАтлетик 2.0»](artifacts/jira-sandbox/)** — **готово (v1.0):** полный цикл Scrum/PO-артефактов поверх реальных данных К2: `Epic FIT-1 → 12 User Stories & Tasks + AC → RICE/MoSCoW → Sprint 1 Board (21/21 SP) → Burndown & Retro`. Закрывает Scrum/PO-процесс рабочими артефактами без фейкового стажа.
+  - [Jira_sandbox_FitAtletic.md](artifacts/jira-sandbox/Jira_sandbox_FitAtletic.md) · [Jira_sandbox_FitAtletic.pdf](artifacts/jira-sandbox/Jira_sandbox_FitAtletic.pdf)
+  - Визуалы: [Доска Sprint 1](artifacts/jira-sandbox/board_sprint1_snapshot.png) · [Матрица RICE + MoSCoW](artifacts/jira-sandbox/rice_moscow_matrix.png) · [Burndown Sprint 1](artifacts/jira-sandbox/burndown_sprint1.png)
+  - CSV / Jira Cloud импорт: [jira_import_fit_atletic.csv](artifacts/jira-sandbox/jira_import_fit_atletic.csv) · [prioritization_rice_moscow.csv](artifacts/jira-sandbox/prioritization_rice_moscow.csv) · [burndown_sprint1.csv](artifacts/jira-sandbox/burndown_sprint1.csv)
 
 ## Матрица навыков (по уровням: артефакт → уровень)
 
@@ -44,7 +47,7 @@
 ```bash
 cd tools
 npm install
-npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf
+npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Jira_sandbox_FitAtletic.pdf
 ```
 
 ## Дисклеймер и честные границы
