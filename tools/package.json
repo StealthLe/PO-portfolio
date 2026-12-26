@@ -1,0 +1,16 @@
+{
+  "name": "po-portfolio-tools",
+  "private": true,
+  "type": "module",
+  "description": "Генерация PDF для продуктовых кейсов PO-portfolio",
+  "scripts": {
+    "build": "node md2pdf.mjs ../cases/k2-gym-product/K2_product_case.md ../cases/k2-gym-product/K2_product_case.pdf && node md2pdf.mjs ../cases/k3-client-journey/K3_po_case.md ../cases/k3-client-journey/K3_po_case.pdf && node md2pdf.mjs ../cases/k4-faq-bot-po/K4_po_case.md ../cases/k4-faq-bot-po/K4_po_case.pdf",
+    "build:k2": "node md2pdf.mjs ../cases/k2-gym-product/K2_product_case.md ../cases/k2-gym-product/K2_product_case.pdf",
+    "build:k3": "node md2pdf.mjs ../cases/k3-client-journey/K3_po_case.md ../cases/k3-client-journey/K3_po_case.pdf",
+    "build:k4": "node md2pdf.mjs ../cases/k4-faq-bot-po/K4_po_case.md ../cases/k4-faq-bot-po/K4_po_case.pdf"
+  },
+  "dependencies": {
+    "dejavu-fonts-ttf": "^2.37.3",
+    "pdfkit": "^0.17.1"
+  }
+}
