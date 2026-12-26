@@ -1,6 +1,6 @@
 # PO-portfolio — Product Owner / Менеджер продукта (финтех · банковские продукты)
 
-Портфолио и карточка резюме для роли **Product Owner / Менеджер продукта (финтех)**: переупаковка кейсов К1–К4 в продуктовой оптике (тарифы, lifecycle, unit-экономика, CJM, user stories + acceptance criteria, eval-driven гейты приёмки) + рабочие PO-артефакты (Jira Sandbox).
+Портфолио и карточка резюме для роли **Product Owner / Менеджер продукта (финтех)**: переупаковка кейсов К1–К4 в продуктовой оптике (тарифы, lifecycle, unit-экономика, CJM, user stories + acceptance criteria, eval-driven гейты приёмки) + рабочие PO-артефакты (**Kaiten Sandbox** — российский аналог Jira).
 
 > **Позиционирование:** 16 лет в банковской сфере (руководитель ДО) + собственный действующий сервисный бизнес = владелец сервисного/банковского продукта с реальным доменом, экономикой и культурой quality gates, а не джун после курсов. Цифровой продуктовый трекинг (DAU/MAU, A/B, конверсии цифровых воронок) не заявляю — это осознанный план ближайшей докачки.
 
@@ -8,7 +8,7 @@
 
 | Репозиторий | Назначение | Статус |
 |---|---|---|
-| **PO-portfolio** (этот репо) | Product Owner оптика: карточка hh.ru, кейсы К1–К4 в PO-рамке, Jira Sandbox (PO-proof) | Основной рабочий репо |
+| **PO-portfolio** (этот репо) | Product Owner оптика: карточка hh.ru, кейсы К1–К4 в PO-рамке, Kaiten Sandbox (PO-proof) | Основной рабочий репо |
 | [PM-portfolio](https://github.com/StealthLe/PM-portfolio) | Project Manager оптика: эталон фактов К1–К4, PM-рамки, пакет артефактов A1–A6, презентация | Read-only источник фактов |
 | [case1-faq-bot](https://github.com/StealthLe/case1-faq-bot) | Кодовая база, KB v0.2, eval-харнесс, гейт-отчёты и демо/видео FAQ-бота К4 (v1.4) | Read-only ссылка |
 
@@ -27,17 +27,17 @@
 | **[К1 · Операционный контекст](cases/k1-operating-context/)** | Доменный фундамент банка (4 контура) · стейкхолдеры · quality gates · «пилот → данные → масштаб» | Реально: **20 → 4 FTE** без потери качества, **40/63 → топ-15** за 2 мес (краткий фон) | [MD](cases/k1-operating-context/K1_context.md) |
 
 ### 3. Артефакты PO (Proof)
-- **[Jira Sandbox «ФитАтлетик 2.0»](artifacts/jira-sandbox/)** — **готово (v1.0):** полный цикл Scrum/PO-артефактов поверх реальных данных К2: `Epic FIT-1 → 12 User Stories & Tasks + AC → RICE/MoSCoW → Sprint 1 Board (21/21 SP) → Burndown & Retro`. Закрывает Scrum/PO-процесс рабочими артефактами без фейкового стажа.
-  - [Jira_sandbox_FitAtletic.md](artifacts/jira-sandbox/Jira_sandbox_FitAtletic.md) · [Jira_sandbox_FitAtletic.pdf](artifacts/jira-sandbox/Jira_sandbox_FitAtletic.pdf)
-  - Визуалы: [Доска Sprint 1](artifacts/jira-sandbox/board_sprint1_snapshot.png) · [Матрица RICE + MoSCoW](artifacts/jira-sandbox/rice_moscow_matrix.png) · [Burndown Sprint 1](artifacts/jira-sandbox/burndown_sprint1.png)
-  - CSV / Jira Cloud импорт: [jira_import_fit_atletic.csv](artifacts/jira-sandbox/jira_import_fit_atletic.csv) · [prioritization_rice_moscow.csv](artifacts/jira-sandbox/prioritization_rice_moscow.csv) · [burndown_sprint1.csv](artifacts/jira-sandbox/burndown_sprint1.csv)
+- **[Kaiten Sandbox «ФитАтлетик 2.0»](artifacts/kaiten-sandbox/)** — **готово (v1.0):** полный цикл Scrum/PO-артефактов в российском трекере **Kaiten (`kaiten.ru`, аналог Jira)** поверх реальных данных К2: `Epic FIT-1 → 12 User Stories & Tasks + чек-листы AC → RICE/MoSCoW → Sprint 1 Board (21/21 SP) → Burndown & Retro`. Закрывает Scrum/PO-процесс рабочими артефактами без фейкового стажа.
+  - [Kaiten_sandbox_FitAtletic.md](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md) · [Kaiten_sandbox_FitAtletic.pdf](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf)
+  - Визуалы: [Scrum-доска Kaiten Sprint 1](artifacts/kaiten-sandbox/board_sprint1_kaiten.png) · [Матрица RICE + MoSCoW](artifacts/kaiten-sandbox/rice_moscow_matrix.png) · [Burndown Sprint 1](artifacts/kaiten-sandbox/burndown_sprint1.png)
+  - CSV / импорт в Kaiten: [kaiten_import_fit_atletic.csv](artifacts/kaiten-sandbox/kaiten_import_fit_atletic.csv) · [prioritization_rice_moscow.csv](artifacts/kaiten-sandbox/prioritization_rice_moscow.csv) · [burndown_sprint1.csv](artifacts/kaiten-sandbox/burndown_sprint1.csv)
 
 ## Матрица навыков (по уровням: артефакт → уровень)
 
 | Уровень | Навыки |
 |---|---|
 | **Продвинутый** | Управление продуктом PO/PM, backlog & user stories + acceptance criteria, приоритизация RICE/MoSCoW, roadmap, CJM / AS-IS → TO-BE (BPMN 2.0), unit-экономика LTV/CAC, тарифное моделирование, stakeholder management, risk/RAID, качество и гейты (eval-driven), системный анализ, MS Excel |
-| **Средний** | SQL (JOIN / агрегации), Python (подготовка данных), Jira / Confluence (epic → story → sprint), Miro, draw.io, Agile / Scrum / Waterfall / Hybrid, AI/LLM (Qwen, GigaChat) — постановка задач + верификация |
+| **Средний** | SQL (JOIN / агрегации), Python (подготовка данных), Kaiten / Jira / Confluence (epic → story → sprint), Miro, draw.io, Agile / Scrum / Waterfall / Hybrid, AI/LLM (Qwen, GigaChat) — постановка задач + верификация |
 | **Базовый** | Power BI / дашборды, A/B-тестирование (план освоения), CAPEX / OPEX, SDLC / UAT |
 
 *Сертификаты не заявляются.*
@@ -47,7 +47,7 @@
 ```bash
 cd tools
 npm install
-npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Jira_sandbox_FitAtletic.pdf
+npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Kaiten_sandbox_FitAtletic.pdf
 ```
 
 ## Дисклеймер и честные границы
@@ -58,4 +58,4 @@ npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, 
 - **К2:** реальный бизнес владельца (ИП, Новокубанск); бюджет, выручка, себестоимость и загрузка — данные владельца; финотчётность не раскрыта, ИНН не публикуется; модель LTV/CAC — иллюстративный сценарий, не замер CRM.
 - **К3:** blueprint на синтетических журналах (2 дня, 52 талона); эффект ~2–2,5 ч/день и ROI — сценарная оценка, не замер; внедрение не выполнялось.
 - **К4:** значения measured (прогон v1.4, 24.12: сет40 49.88/50, мусор 10/10, 0 criticals); MVP принят с задокументированными ограничениями, формальный гейт-PASS не заявлен (owner-слепая не проводилась, генерализация ограничена).
-- **Scrum/PO-процесс:** закрывается артефактами в `artifacts/jira-sandbox/`, а не вымышленным стажем.
+- **Scrum/PO-процесс:** закрывается артефактами в `artifacts/kaiten-sandbox/`, а не вымышленным стажем.

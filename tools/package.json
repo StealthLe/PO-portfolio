@@ -4,11 +4,11 @@
   "type": "module",
   "description": "Генерация PDF для продуктовых кейсов PO-portfolio",
   "scripts": {
-    "build": "node md2pdf.mjs ../cases/k2-gym-product/K2_product_case.md ../cases/k2-gym-product/K2_product_case.pdf && node md2pdf.mjs ../cases/k3-client-journey/K3_po_case.md ../cases/k3-client-journey/K3_po_case.pdf && node md2pdf.mjs ../cases/k4-faq-bot-po/K4_po_case.md ../cases/k4-faq-bot-po/K4_po_case.pdf && node md2pdf.mjs ../artifacts/jira-sandbox/Jira_sandbox_FitAtletic.md ../artifacts/jira-sandbox/Jira_sandbox_FitAtletic.pdf",
+    "build": "node md2pdf.mjs ../cases/k2-gym-product/K2_product_case.md ../cases/k2-gym-product/K2_product_case.pdf && node md2pdf.mjs ../cases/k3-client-journey/K3_po_case.md ../cases/k3-client-journey/K3_po_case.pdf && node md2pdf.mjs ../cases/k4-faq-bot-po/K4_po_case.md ../cases/k4-faq-bot-po/K4_po_case.pdf && node md2pdf.mjs ../artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md ../artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf",
     "build:k2": "node md2pdf.mjs ../cases/k2-gym-product/K2_product_case.md ../cases/k2-gym-product/K2_product_case.pdf",
     "build:k3": "node md2pdf.mjs ../cases/k3-client-journey/K3_po_case.md ../cases/k3-client-journey/K3_po_case.pdf",
     "build:k4": "node md2pdf.mjs ../cases/k4-faq-bot-po/K4_po_case.md ../cases/k4-faq-bot-po/K4_po_case.pdf",
-    "build:jira": "node md2pdf.mjs ../artifacts/jira-sandbox/Jira_sandbox_FitAtletic.md ../artifacts/jira-sandbox/Jira_sandbox_FitAtletic.pdf"
+    "build:kaiten": "node md2pdf.mjs ../artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md ../artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf"
   },
   "dependencies": {
     "dejavu-fonts-ttf": "^2.37.3",

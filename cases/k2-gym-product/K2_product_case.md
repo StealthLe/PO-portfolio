@@ -134,7 +134,7 @@ subtitle: Тарифная сетка · Lifecycle и Retention · Unit-экон
 | Приоритет | Инициатива | Какую метрику двигает |
 |---|---|---|
 | P1 (Quick Win) | Дневные и обеденные пакеты (12:00–16:00) для удалёнщиков и студентов | Загрузка обеда (40% → 55–60%) |
-| P1 (PO-proof) | Формализация развития в **Jira Sandbox «ФитАтлетик 2.0»** (Epic → 12 Stories + AC → RICE/MoSCoW → Sprint 1 → Burndown) | Прозрачность backlog и спринт-поставки (`artifacts/jira-sandbox/Jira_sandbox_FitAtletic.md`) |
+| P1 (PO-proof) | Формализация развития в **Kaiten Sandbox «ФитАтлетик 2.0»** (российский аналог Jira: Epic → 12 Stories + AC → RICE/MoSCoW → Sprint 1 → Burndown) | Прозрачность backlog и спринт-поставки (`artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md`) |
 | P2 | Лёгкий CRM-учёт абонементов и напоминаний о продлении (за 7 дней до конца) | Retention / доля продлений (измеримый когортный учёт) |
 | P3 | Онлайн-заявка и предоплата длинных абонементов на сайте | Конверсия сайт → визит, доля абонементов 6–12 мес |
 

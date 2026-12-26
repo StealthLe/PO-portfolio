@@ -62,11 +62,11 @@
 > Уровни подтверждены артефактами портфолио (`PO-portfolio`, `PM-portfolio`, `case1-faq-bot`). Сертификаты не заявляются.
 
 - **Продвинутый:** управление продуктом PO/PM, backlog & user stories + acceptance criteria, приоритизация RICE/MoSCoW, roadmap, CJM / AS-IS → TO-BE (BPMN 2.0), unit-экономика LTV/CAC, тарифное моделирование, stakeholder management, risk/RAID, качество и гейты (eval-driven), системный анализ, MS Excel.
-- **Средний:** SQL (JOIN / агрегации), Python (подготовка данных), Jira / Confluence (epic → story → sprint), Miro, draw.io, Agile / Scrum / Waterfall / Hybrid, AI/LLM (Qwen, GigaChat) — постановка задач + верификация.
+- **Средний:** SQL (JOIN / агрегации), Python (подготовка данных), Kaiten / Jira / Confluence (epic → story → sprint), Miro, draw.io, Agile / Scrum / Waterfall / Hybrid, AI/LLM (Qwen, GigaChat) — постановка задач + верификация.
 - **Базовый:** Power BI / дашборды, A/B-тестирование (план освоения), CAPEX / OPEX, SDLC / UAT.
 
 **Ключевые теги для поля «Ключевые навыки» на hh.ru:**  
-`Product Ownership` · `Product Management` · `Управление продуктом` · `Product Backlog` · `User Stories` · `Acceptance Criteria` · `RICE / MoSCoW` · `Roadmap` · `CJM` · `BPMN 2.0` · `Unit-экономика (LTV/CAC)` · `Тарифное моделирование` · `Stakeholder Management` · `Risk Management (RAID)` · `Quality Gates` · `Системный анализ` · `Jira` · `Confluence` · `SQL` · `Python` · `MS Excel` · `Agile / Scrum` · `Финтех / Банковские продукты`
+`Product Ownership` · `Product Management` · `Управление продуктом` · `Product Backlog` · `User Stories` · `Acceptance Criteria` · `RICE / MoSCoW` · `Roadmap` · `CJM` · `BPMN 2.0` · `Unit-экономика (LTV/CAC)` · `Тарифное моделирование` · `Stakeholder Management` · `Risk Management (RAID)` · `Quality Gates` · `Системный анализ` · `Kaiten` · `Jira` · `Confluence` · `SQL` · `Python` · `MS Excel` · `Agile / Scrum` · `Финтех / Банковские продукты`
 
 ---
 
@@ -84,13 +84,13 @@
 
 AI-инструменты (Qwen, GigaChat) использую как управленец: ставлю задачи и критерии приёмки, проверяю результат измеримыми прогонами (eval-driven), не принимаю «на слово». В публичные модели и прототипы передаю только синтетические данные — без реальных данных клиентов и банка.
 
-**Честная граница:** мой основной трек — сервисный и банковский продукт (тарифы, lifecycle, CJM, требования, гейты качества, P&L). Цифровых продуктовых метрик (DAU/MAU, A/B-эксперименты, конверсии цифровых воронок) в коммерческом проде не вёл — это мой осознанный план ближайшей докачки. Scrum/PO-процесс закрываю рабочими артефактами в Jira-sandbox портфолио, а не вымышленным стажем.
+**Честная граница:** мой основной трек — сервисный и банковский продукт (тарифы, lifecycle, CJM, требования, гейты качества, P&L). Цифровых продуктовых метрик (DAU/MAU, A/B-эксперименты, конверсии цифровых воронок) в коммерческом проде не вёл — это мой осознанный план ближайшей докачки. Scrum/PO-процесс закрываю рабочими артефактами в Kaiten-sandbox (российский аналог Jira) в портфолио, а не вымышленным стажем.
 
 ---
 
 ## 6. Портфолио (ссылки для карточки hh.ru и сопроводительных писем)
 
-- **PO-портфолио (основная ссылка):** https://github.com/StealthLe/PO-portfolio — карточка резюме, кейсы К1–К4 в продуктовой оптике (К2 тарифы/lifecycle/LTV-CAC, К3 CJM/user stories/AC, К4 PO-приёмка/гейт/backlog) + Jira-sandbox (PO-proof: epic → stories + AC → RICE/MoSCoW → sprint → burndown).
+- **PO-портфолио (основная ссылка):** https://github.com/StealthLe/PO-portfolio — карточка резюме, кейсы К1–К4 в продуктовой оптике (К2 тарифы/lifecycle/LTV-CAC, К3 CJM/user stories/AC, К4 PO-приёмка/гейт/backlog) + Kaiten-sandbox (PO-proof в российском аналоге Jira: epic → stories + AC → RICE/MoSCoW → sprint → burndown).
 - **Код и eval FAQ-бота К4:** https://github.com/StealthLe/case1-faq-bot — KB, retrieval, тест-харнесс, гейт-отчёты, демо/видео.
 - **PM-портфолио (проектная оптика):** https://github.com/StealthLe/PM-portfolio — PM-рамки, артефакты A1–A6, презентационный пакет.
 
