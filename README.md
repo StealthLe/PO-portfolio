@@ -31,6 +31,10 @@
   - [Kaiten_sandbox_FitAtletic.md](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md) · [Kaiten_sandbox_FitAtletic.pdf](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf)
   - Визуалы: [Scrum-доска Kaiten Sprint 1](artifacts/kaiten-sandbox/board_sprint1_kaiten.png) · [Матрица RICE + MoSCoW](artifacts/kaiten-sandbox/rice_moscow_matrix.png) · [Burndown Sprint 1](artifacts/kaiten-sandbox/burndown_sprint1.png)
   - CSV / импорт в Kaiten: [kaiten_import_fit_atletic.csv](artifacts/kaiten-sandbox/kaiten_import_fit_atletic.csv) · [prioritization_rice_moscow.csv](artifacts/kaiten-sandbox/prioritization_rice_moscow.csv) · [burndown_sprint1.csv](artifacts/kaiten-sandbox/burndown_sprint1.csv)
+- **[Финтех PRD + ТЗ + SQL: Цифровой онбординг РКО МСБ](artifacts/fintech-prd-rko/)** — **готово (v1.0):** синтетический продуктовый и системный пакет («Банк N», ИП/ООО на УСН/ПСН): тарифная модель и unit-экономика 3 пакетов (`LTV/CAC 6.04×`, `Payback 4.3 мес`), CJM `AS-IS → TO-BE` (время до реквизитов `3–5 дн. → ≤2 мин`), 8 User Stories + BDD AC, контейнерная архитектура C4 (ФНС / 115-ФЗ / 161-ФЗ / 152-ФЗ / АБС / Kafka→DWH), RAID, Tracking Plan, 4 проверенных SQL-запроса и дизайн A/B + Go/No-Go.
+  - [PRD_RKO_Onboarding_SME.md](artifacts/fintech-prd-rko/PRD_RKO_Onboarding_SME.md) · [PRD_RKO_Onboarding_SME.pdf](artifacts/fintech-prd-rko/PRD_RKO_Onboarding_SME.pdf)
+  - Визуалы: [CJM AS-IS→TO-BE](artifacts/fintech-prd-rko/rko_cjm_flow.png) · [Архитектура C4 + комплаенс](artifacts/fintech-prd-rko/rko_architecture_c4.png) · [Воронка и Unit-экономика](artifacts/fintech-prd-rko/rko_funnel_unit_economics.png)
+  - SQL и данные: [rko_product_metrics.sql](artifacts/fintech-prd-rko/rko_product_metrics.sql) · [rko_tariffs_unit_economics.csv](artifacts/fintech-prd-rko/rko_tariffs_unit_economics.csv) · [rko_funnel_metrics.csv](artifacts/fintech-prd-rko/rko_funnel_metrics.csv)
 
 ## Матрица навыков (по уровням: артефакт → уровень)
 
@@ -47,7 +51,7 @@
 ```bash
 cd tools
 npm install
-npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Kaiten_sandbox_FitAtletic.pdf
+npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Kaiten_sandbox_FitAtletic.pdf, PRD_RKO_Onboarding_SME.pdf
 ```
 
 ## Дисклеймер и честные границы
