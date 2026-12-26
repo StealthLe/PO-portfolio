@@ -1,6 +1,6 @@
 # PO-portfolio — Product Owner / Менеджер продукта (финтех · банковские продукты)
 
-Портфолио и карточка резюме для роли **Product Owner / Менеджер продукта (финтех)**: переупаковка кейсов К1–К4 в продуктовой оптике (тарифы, lifecycle, unit-экономика, CJM, user stories + acceptance criteria, eval-driven гейты приёмки) + рабочие PO-артефакты (**Kaiten Sandbox** — российский аналог Jira).
+Портфолио и карточка резюме для роли **Product Owner / Менеджер продукта (финтех)**: переупаковка кейсов К1–К4 в продуктовой оптике (тарифы, lifecycle, unit-экономика, CJM, user stories + acceptance criteria, eval-driven гейты приёмки) + **5 сквозных рабочих PO-артефактов** (Product Discovery, Product Strategy & OKR/Roadmap, Fintech PRD + C4 + SQL, Kaiten Sandbox Scrum-доска, A/B Experiment Design & Python/SQL).
 
 > **Позиционирование:** 16 лет в банковской сфере (руководитель ДО) + собственный действующий сервисный бизнес = владелец сервисного/банковского продукта с реальным доменом, экономикой и культурой quality gates, а не джун после курсов. Цифровой продуктовый трекинг (DAU/MAU, A/B, конверсии цифровых воронок) не заявляю — это осознанный план ближайшей докачки.
 
@@ -8,7 +8,7 @@
 
 | Репозиторий | Назначение | Статус |
 |---|---|---|
-| **PO-portfolio** (этот репо) | Product Owner оптика: карточка hh.ru, кейсы К1–К4 в PO-рамке, Kaiten Sandbox (PO-proof) | Основной рабочий репо |
+| **PO-portfolio** (этот репо) | Product Owner оптика: карточка hh.ru, кейсы К1–К4 в PO-рамке, 5 сквозных PO-артефактов | Основной рабочий репо |
 | [PM-portfolio](https://github.com/StealthLe/PM-portfolio) | Project Manager оптика: эталон фактов К1–К4, PM-рамки, пакет артефактов A1–A6, презентация | Read-only источник фактов |
 | [case1-faq-bot](https://github.com/StealthLe/case1-faq-bot) | Кодовая база, KB v0.2, eval-харнесс, гейт-отчёты и демо/видео FAQ-бота К4 (v1.4) | Read-only ссылка |
 
@@ -35,6 +35,18 @@
   - [PRD_RKO_Onboarding_SME.md](artifacts/fintech-prd-rko/PRD_RKO_Onboarding_SME.md) · [PRD_RKO_Onboarding_SME.pdf](artifacts/fintech-prd-rko/PRD_RKO_Onboarding_SME.pdf)
   - Визуалы: [CJM AS-IS→TO-BE](artifacts/fintech-prd-rko/rko_cjm_flow.png) · [Архитектура C4 + комплаенс](artifacts/fintech-prd-rko/rko_architecture_c4.png) · [Воронка и Unit-экономика](artifacts/fintech-prd-rko/rko_funnel_unit_economics.png)
   - SQL и данные: [rko_product_metrics.sql](artifacts/fintech-prd-rko/rko_product_metrics.sql) · [rko_tariffs_unit_economics.csv](artifacts/fintech-prd-rko/rko_tariffs_unit_economics.csv) · [rko_funnel_metrics.csv](artifacts/fintech-prd-rko/rko_funnel_metrics.csv)
+- **[Продуктовая стратегия, OKR и Roadmap Q1–Q4 (МСБ «Банк N»)](artifacts/product-strategy-roadmap/)** — **готово (v1.0):** синтетический годовой цикл Senior PO: Strategy House (`Vision → North Star → 3 Objectives / 9 KR с Guardrails`), Outcome-Based Roadmap Q1–Q4 (`Now / Next / Later`, 10 инициатив с релизными гейтами и рамкой CAPEX/OPEX), Stakeholder Power/Interest + RACI (8 стейкхолдеров, механика снятия конфликта KPI сети ДО) и Pre-Mortem.
+  - [Product_Strategy_Roadmap_SME.md](artifacts/product-strategy-roadmap/Product_Strategy_Roadmap_SME.md) · [Product_Strategy_Roadmap_SME.pdf](artifacts/product-strategy-roadmap/Product_Strategy_Roadmap_SME.pdf)
+  - Визуалы: [Strategy House & OKR](artifacts/product-strategy-roadmap/strategy_house_okr.png) · [Roadmap Q1–Q4](artifacts/product-strategy-roadmap/roadmap_q1_q4.png) · [Stakeholder Matrix & RACI](artifacts/product-strategy-roadmap/stakeholder_matrix_raci.png)
+  - Данные (CSV): [okr_matrix.csv](artifacts/product-strategy-roadmap/okr_matrix.csv) · [roadmap_initiatives.csv](artifacts/product-strategy-roadmap/roadmap_initiatives.csv) · [stakeholder_raci.csv](artifacts/product-strategy-roadmap/stakeholder_raci.csv)
+- **[A/B Experiment Design & Analytics (РКО МСБ «Банк N»)](artifacts/experiment-ab-analytics/)** — **готово (v1.0):** воспроизводимый синтетический расчёт размера выборки (α=0.05, мощность 80%/90%), Python-симулятор (`seed=42`, stdlib only) с 3 экспериментами (2 `SHIP` + 1 `ROLLBACK` по просадке основного шага), 3 SQL-запроса (SRM chi-square, ITT Primary + Guardrails, Incremental CM) и протокол принятия решений PO.
+  - [AB_Experiment_Design_Fintech.md](artifacts/experiment-ab-analytics/AB_Experiment_Design_Fintech.md) · [AB_Experiment_Design_Fintech.pdf](artifacts/experiment-ab-analytics/AB_Experiment_Design_Fintech.pdf)
+  - Код и SQL: [ab_sample_size_and_eval.py](artifacts/experiment-ab-analytics/ab_sample_size_and_eval.py) · [ab_experiment_analysis.sql](artifacts/experiment-ab-analytics/ab_experiment_analysis.sql) · [ab_experiments_design.csv](artifacts/experiment-ab-analytics/ab_experiments_design.csv) · [ab_synthetic_results.csv](artifacts/experiment-ab-analytics/ab_synthetic_results.csv)
+  - Визуалы: [Кривые выборки и дизайн](artifacts/experiment-ab-analytics/ab_sample_size_curves.png) · [Forest Plot & 95% ДИ](artifacts/experiment-ab-analytics/ab_lift_confidence_intervals.png) · [Протокол Ship/Iterate/Rollback](artifacts/experiment-ab-analytics/ab_decision_framework.png)
+- **[Product Discovery Pack: CustDev, JTBD, OST & Assumption Mapper](artifacts/discovery-custdev-interviews/)** — **готово (v1.0):** синтетический пакет Discovery до бэклога: гайд глубинного интервью (*The Mom Test*), карта сил прогресса JTBD (`Push/Pull/Anxiety/Habit`), Opportunity Solution Tree (Тереза Торрес, 4 Opportunities → 8 Solutions), Assumption Mapper (10 допущений V/U/F/B + Top-4 карточки экспериментов) и синтетический шаблон синтеза 12 интервью.
+  - [Product_Discovery_CustDev_SME.md](artifacts/discovery-custdev-interviews/Product_Discovery_CustDev_SME.md) · [Product_Discovery_CustDev_SME.pdf](artifacts/discovery-custdev-interviews/Product_Discovery_CustDev_SME.pdf)
+  - Визуалы: [Opportunity Solution Tree](artifacts/discovery-custdev-interviews/opportunity_solution_tree.png) · [JTBD Forces](artifacts/discovery-custdev-interviews/jtbd_forces_diagram.png) · [Assumption Mapper](artifacts/discovery-custdev-interviews/assumption_priority_matrix.png)
+  - Данные (CSV): [jtbd_and_ost.csv](artifacts/discovery-custdev-interviews/jtbd_and_ost.csv) · [assumption_tests.csv](artifacts/discovery-custdev-interviews/assumption_tests.csv) · [custdev_synthetic_synthesis.csv](artifacts/discovery-custdev-interviews/custdev_synthetic_synthesis.csv)
 
 ## Матрица навыков (по уровням: артефакт → уровень)
 
@@ -51,7 +63,7 @@
 ```bash
 cd tools
 npm install
-npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, K4_po_case.pdf, Kaiten_sandbox_FitAtletic.pdf, PRD_RKO_Onboarding_SME.pdf
+npm run build   # пересобирает все 8 PDF (K2, K3, K4, Kaiten, PRD, Strategy, A/B, Discovery)
 ```
 
 ## Дисклеймер и честные границы
@@ -62,4 +74,5 @@ npm run build   # пересобирает K2_product_case.pdf, K3_po_case.pdf, 
 - **К2:** реальный бизнес владельца (ИП, Новокубанск); бюджет, выручка, себестоимость и загрузка — данные владельца; финотчётность не раскрыта, ИНН не публикуется; модель LTV/CAC — иллюстративный сценарий, не замер CRM.
 - **К3:** blueprint на синтетических журналах (2 дня, 52 талона); эффект ~2–2,5 ч/день и ROI — сценарная оценка, не замер; внедрение не выполнялось.
 - **К4:** значения measured (прогон v1.4, 24.12: сет40 49.88/50, мусор 10/10, 0 criticals); MVP принят с задокументированными ограничениями, формальный гейт-PASS не заявлен (owner-слепая не проводилась, генерализация ограничена).
-- **Scrum/PO-процесс:** закрывается артефактами в `artifacts/kaiten-sandbox/`, а не вымышленным стажем.
+- **Scrum/PO-процесс и цифровые эксперименты:** закрываются воспроизводимыми синтетическими артефактами в `artifacts/kaiten-sandbox/` и `artifacts/experiment-ab-analytics/` (`seed=42`), а не вымышленным стажем.
+- **Новые синтетические пакеты МСБ («Банк N»):** `artifacts/fintech-prd-rko/`, `artifacts/product-strategy-roadmap/`, `artifacts/discovery-custdev-interviews/` (включая `custdev_synthetic_synthesis.csv` — учебный шаблон, не полевые интервью).

@@ -90,7 +90,7 @@ AI-инструменты (Qwen, GigaChat) использую как управ�
 
 ## 6. Портфолио (ссылки для карточки hh.ru и сопроводительных писем)
 
-- **PO-портфолио (основная ссылка):** https://github.com/StealthLe/PO-portfolio — карточка резюме, кейсы К1–К4 в продуктовой оптике (К2 тарифы/lifecycle/LTV-CAC, К3 CJM/user stories/AC, К4 PO-приёмка/гейт/backlog), Kaiten-sandbox (PO-proof в российском аналоге Jira) и финтех PRD + ТЗ + SQL по цифровому онбордингу РКО МСБ (`artifacts/fintech-prd-rko/`).
+- **PO-портфолио (основная ссылка):** https://github.com/StealthLe/PO-portfolio — карточка резюме, кейсы К1–К4 в продуктовой оптике (К2 тарифы/lifecycle/LTV-CAC, К3 CJM/user stories/AC, К4 PO-приёмка/гейт/backlog) и 5 сквозных PO-артефактов: Product Discovery (`discovery-custdev-interviews`), Product Strategy & OKR/Roadmap (`product-strategy-roadmap`), финтех PRD + ТЗ + SQL по РКО МСБ (`fintech-prd-rko`), Kaiten-sandbox в российском аналоге Jira (`kaiten-sandbox`) и дизайн A/B-экспериментов с Python/SQL (`experiment-ab-analytics`).
 - **Код и eval FAQ-бота К4:** https://github.com/StealthLe/case1-faq-bot — KB, retrieval, тест-харнесс, гейт-отчёты, демо/видео.
 - **PM-портфолио (проектная оптика):** https://github.com/StealthLe/PM-portfolio — PM-рамки, артефакты A1–A6, презентационный пакет.
 
