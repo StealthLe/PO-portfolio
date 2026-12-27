@@ -15,6 +15,7 @@ npm run build:k5        # оба PDF кейса К5 (K5_po_case.pdf + K5_po_fram
 npm run build:k5-case      # только K5_po_case.pdf
 npm run build:k5-framework # только K5_po_framework.pdf
 npm run build:presentation # все 7 PDF презентаций PO (PO_portfolio_presentation, PO_skills_matrix, K1_po_brief–K5_po_brief)
+npm run build:resume    # резюме PO в формате hh.ru: resume/Коровяковский_Иван_Вячеславович_PO.pdf
 npm run build:artifacts # все 5 PDF рабочих артефактов
 npm run build:kaiten    # только artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf
 npm run build:prd       # только artifacts/fintech-prd-rko/PRD_RKO_Onboarding_SME.pdf
