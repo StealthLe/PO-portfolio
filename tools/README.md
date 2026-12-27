@@ -7,10 +7,13 @@
 ```bash
 cd tools
 npm install
-npm run build           # собирает все 8 PDF (K2, K3, K4, Kaiten, PRD, Strategy, A/B, Discovery)
+npm run build           # собирает все 10 PDF (K2, K3, K4, K5 case/framework, Kaiten, PRD, Strategy, A/B, Discovery)
 npm run build:k2        # только K2_product_case.pdf
 npm run build:k3        # только K3_po_case.pdf
 npm run build:k4        # только K4_po_case.pdf
+npm run build:k5        # оба PDF кейса К5 (K5_po_case.pdf + K5_po_framework.pdf)
+npm run build:k5-case      # только K5_po_case.pdf
+npm run build:k5-framework # только K5_po_framework.pdf
 npm run build:kaiten    # только artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf
 npm run build:prd       # только artifacts/fintech-prd-rko/PRD_RKO_Onboarding_SME.pdf
 npm run build:strategy  # только artifacts/product-strategy-roadmap/Product_Strategy_Roadmap_SME.pdf
