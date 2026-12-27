@@ -7,3 +7,4 @@
 - [K2_product_case.pdf](K2_product_case.pdf) — версия для просмотра и приложения к отклику.
 
 Проектная версия кейса (смета, критический путь, подрядчики): https://github.com/StealthLe/PM-portfolio/tree/main/cases/k2-gym-launch
+- План доставки продукта (release milestones M1–M6, ссылка на WBS/Gantt без дубля): https://github.com/StealthLe/PM-portfolio/tree/main/cases/k2-gym-launch/artifacts/wbs-gantt
