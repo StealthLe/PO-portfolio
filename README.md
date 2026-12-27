@@ -27,7 +27,21 @@
 | **[К5 · Бюджет как финансовый продукт](cases/k5-budget-product/)** | Financial Product Ownership, backlog 12 программ, MoSCoW/RICE, roadmap и сессии-итерации, план/факт и acceptance, defect-detection R1–R8 | Реальные публичные данные (2025–2027): доходы `538,7 млн ₽`, расходы `543,2 млн ₽`, дефицит `27,1 → 4,5 млн ₽` (−83,4%), долг `38,0 млн ₽` КО-only, гарантии = 0; моя роль — председатель комитета (2-й срок, 8 лет; не CFO и не глава) | [Кейс MD](cases/k5-budget-product/K5_po_case.md) · [PDF](cases/k5-budget-product/K5_po_case.pdf) · [PO-рамка MD](cases/k5-budget-product/K5_po_framework.md) · [PDF](cases/k5-budget-product/K5_po_framework.pdf) · 5 CSV + R1–R8 |
 | **[К1 · Операционный контекст](cases/k1-operating-context/)** | Банковский домен (4 контура отделения), стейкхолдеры, контроль качества, поэтапный запуск | Реальные результаты: **20 → 4 FTE** без потери качества, **40/63 → топ-15** за 2 месяца | [MD](cases/k1-operating-context/K1_context.md) |
 
-### 3. Рабочие продуктовые артефакты
+### 3. Презентации PO (с расшифровкой терминологии)
+
+Отдельный пакет презентаций для Product Owner / Менеджера продукта (от моего первого лица, без соавторства, с глоссарием терминов в каждом документе; пересборка: `cd tools && npm run build:presentation`).
+
+| Документ | Назначение | Файлы |
+|---|---|---|
+| **[Сводная презентация PO-портфолио](presentation/PO_portfolio_presentation.md)** | Позиционирование, честные границы, карта К1–К5 и 5 артефактов, слайды по кейсам и единый глоссарий терминов (4 блока) | [MD](presentation/PO_portfolio_presentation.md) · [PDF](presentation/PO_portfolio_presentation.pdf) |
+| **[Матрица PO-компетенций](presentation/PO_skills_matrix.md)** | Уровни владения навыками, доказательная база, зоны роста и расшифровка терминов | [MD](presentation/PO_skills_matrix.md) · [PDF](presentation/PO_skills_matrix.pdf) |
+| **[Презентация К1 · Операционная модель ДО](presentation/K1_po_brief.md)** | Краткий питч кейса К1 + расшифровка терминов | [MD](presentation/K1_po_brief.md) · [PDF](presentation/K1_po_brief.pdf) |
+| **[Презентация К2 · «ФитАтлетик»](presentation/K2_po_brief.md)** | Краткий питч кейса К2 (тарифы, загрузка, unit-экономика) + расшифровка терминов | [MD](presentation/K2_po_brief.md) · [PDF](presentation/K2_po_brief.pdf) |
+| **[Презентация К3 · Клиентопоток банка](presentation/K3_po_brief.md)** | Краткий питч кейса К3 (CJM, BPMN, User Stories, AC, пилот) + расшифровка терминов | [MD](presentation/K3_po_brief.md) · [PDF](presentation/K3_po_brief.pdf) |
+| **[Презентация К4 · FAQ-бот «Заречный»](presentation/K4_po_brief.md)** | Краткий питч кейса К4 (требования, Quality Gates, приёмка AI-MVP) + расшифровка терминов | [MD](presentation/K4_po_brief.md) · [PDF](presentation/K4_po_brief.pdf) |
+| **[Презентация К5 · Бюджет как продукт](presentation/K5_po_brief.md)** | Краткий питч кейса К5 (Financial PO, 12 программ, R1–R8, публичные данные) + расшифровка терминов | [MD](presentation/K5_po_brief.md) · [PDF](presentation/K5_po_brief.pdf) |
+
+### 4. Рабочие продуктовые артефакты
 
 - **[Kaiten: бэклог и спринт «ФитАтлетик 2.0»](artifacts/kaiten-sandbox/)** — декомпозиция `Epic FIT-1 → 12 User Stories & Tasks + чек-листы AC`, приоритизация RICE/MoSCoW, доска Sprint 1 (21/21 SP), диаграмма сгорания и ретроспектива в российском трекере **Kaiten (`kaiten.ru`)** на базе данных моего кейса К2.
   - [Kaiten_sandbox_FitAtletic.md](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md) · [Kaiten_sandbox_FitAtletic.pdf](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf)
@@ -65,7 +79,7 @@
 ```bash
 cd tools
 npm install
-npm run build   # собирает все 10 PDF (K2, K3, K4, K5 case/framework, Kaiten, PRD, Strategy, A/B, Discovery)
+npm run build   # собирает все 17 PDF (K2–K5, 7 презентаций PO, Kaiten, PRD, Strategy, A/B, Discovery)
 ```
 
 ## Происхождение данных и дисклеймер
