@@ -1,15 +1,15 @@
 # PO-portfolio — Product Owner / Менеджер продукта (финтех, банковские продукты)
 
-Портфолио и карточка резюме для роли **Product Owner / Менеджер продукта (финтех)**: кейсы К1–К4 в продуктовой логике (тарифы, удержание, unit-экономика, CJM, пользовательские истории и критерии приёмки, измеримые гейты качества) и **5 рабочих продуктовых артефактов** (исследование продукта, годовая стратегия и OKR/Roadmap, PRD + архитектура C4 + SQL по РКО МСБ, доска спринта в Kaiten, дизайн A/B-экспериментов на Python и SQL).
+Моё портфолио и карточка резюме для роли **Product Owner / Менеджер продукта (финтех)**: кейсы К1–К5 в продуктовой логике (операционная модель банка, тарифы, удержание, unit-экономика, CJM, пользовательские истории и критерии приёмки, измеримые гейты качества, годовой бюджет ~0,5 млрд ₽ как финансовый продукт) и **5 рабочих продуктовых артефактов** (исследование продукта, годовая стратегия и OKR/Roadmap, PRD + архитектура C4 + SQL по РКО МСБ, доска спринта в Kaiten, дизайн A/B-экспериментов на Python и SQL).
 
-> **Профиль:** 16 лет в банковской сфере (руководитель дополнительного офиса) и собственный действующий сервисный бизнес. Опираюсь на практику управления банковским отделением, P&L, требованиями и качеством сервиса. Коммерческого опыта с цифровыми продуктовыми метриками (DAU/MAU, онлайн A/B-тесты на трафике, конверсии цифровых воронок) не было — это зона ближайшего профессионального развития.
+> **Профиль:** 16 лет в банковской сфере (руководитель дополнительного офиса), собственный действующий сервисный бизнес и 8 лет в роли председателя комитета по бюджету и налогам (годовой бюджет ~0,5 млрд ₽). Опираюсь на практику управления банковским отделением, P&L, бюджетирования, требованиями и качеством сервиса. Коммерческого опыта с цифровыми продуктовыми метриками (DAU/MAU, онлайн A/B-тесты на трафике, конверсии цифровых воронок) не было — это зона моего ближайшего профессионального развития.
 
 ## Структура репозиториев
 
 | Репозиторий | Назначение | Статус |
 |---|---|---|
-| **PO-portfolio** (текущий) | Продуктовая оптика: карточка hh.ru, кейсы К1–К4, 5 рабочих продуктовых артефактов | Основной репозиторий |
-| [PM-portfolio](https://github.com/StealthLe/PM-portfolio) | Проектная оптика: базовые факты К1–К4, артефакты A1–A6, презентация | Источник фактов (read-only) |
+| **PO-portfolio** (текущий) | Продуктовая оптика: карточка hh.ru, кейсы К1–К5, 5 рабочих продуктовых артефактов | Основной репозиторий |
+| [PM-portfolio](https://github.com/StealthLe/PM-portfolio) | Проектная оптика: базовые факты К1–К5, артефакты A1–A6, презентация | Источник фактов (read-only) |
 | [case1-faq-bot](https://github.com/StealthLe/case1-faq-bot) | Кодовая база, база знаний v0.2, тестовый стенд, отчёты прогонов и демо FAQ-бота К4 (v1.4) | Код и отчёты (read-only) |
 
 ## Содержание
@@ -21,14 +21,15 @@
 
 | Кейс | Продуктовый фокус | Ключевые факты и статус | Файлы |
 |---|---|---|---|
-| **[К2 · «ФитАтлетик»](cases/k2-gym-product/)** *(основной продуктовый кейс)* | Тарифная сетка, управление загрузкой по окнам, удержание, unit-экономика (LTV/CAC) | Реальный бизнес (2015 → 2018): запуск 2,8 млн ₽, выручка 100 → 400+ тыс. ₽/мес, загрузка 70%, прибыль со 2-го года; LTV/CAC — расчётная модель | [MD](cases/k2-gym-product/K2_product_case.md) · [PDF](cases/k2-gym-product/K2_product_case.pdf) |
+| **[К2 · «ФитАтлетик»](cases/k2-gym-product/)** *(основной продуктовый кейс)* | Тарифная сетка, управление загрузкой по окнам, удержание, unit-экономика (LTV/CAC) | Мой реальный бизнес (2015 → 2018): запуск 2,8 млн ₽, выручка 100 → 400+ тыс. ₽/мес, загрузка 70%, прибыль со 2-го года; LTV/CAC — расчётная модель | [MD](cases/k2-gym-product/K2_product_case.md) · [PDF](cases/k2-gym-product/K2_product_case.pdf) |
 | **[К3 · Клиентопоток банка](cases/k3-client-journey/)** | Клиентский путь (AS-IS → TO-BE), BPMN 2.0, User Stories + AC, RICE/MoSCoW, критерии пилота | Модельные замеры (2 дня, 52 талона): отток 9,6%, бумага 27,7%, p90 40 мин; 5 решений TO-BE (расчётный эффект ~2–2,5 ч/день до пилота); схема без внедрения | [MD](cases/k3-client-journey/K3_po_case.md) · [PDF](cases/k3-client-journey/K3_po_case.pdf) · BPMN + дашборд |
-| **[К4 · FAQ-бот «Заречный»](cases/k4-faq-bot-po/)** | Бэклог требований, критерии приёмки, измеримые тесты качества, итерации v1.0 → v1.4 | Фактический прогон v1.4: сет40 **49.88/50**, мусор **10/10**, **0 критических ошибок**; MVP принят с ограничениями (формальный PASS не заявлен, слепая проверка владельцем не проводилась) | [MD](cases/k4-faq-bot-po/K4_po_case.md) · [PDF](cases/k4-faq-bot-po/K4_po_case.pdf) · [репо бота](https://github.com/StealthLe/case1-faq-bot) |
+| **[К4 · FAQ-бот «Заречный»](cases/k4-faq-bot-po/)** | Бэклог требований, критерии приёмки, измеримые тесты качества, итерации v1.0 → v1.4 | Фактический прогон v1.4: сет40 **49.88/50**, мусор **10/10**, **0 критических ошибок**; MVP принят мной с ограничениями (формальный PASS не заявлен, моя слепая проверка не проводилась) | [MD](cases/k4-faq-bot-po/K4_po_case.md) · [PDF](cases/k4-faq-bot-po/K4_po_case.pdf) · [репо бота](https://github.com/StealthLe/case1-faq-bot) |
+| **[К5 · Бюджет как финансовый продукт](cases/k5-budget-product/)** | Financial Product Ownership, backlog 12 программ, MoSCoW/RICE, roadmap и сессии-итерации, план/факт и acceptance, defect-detection R1–R8 | Реальные публичные данные (2025–2027): доходы `538,7 млн ₽`, расходы `543,2 млн ₽`, дефицит `27,1 → 4,5 млн ₽` (−83,4%), долг `38,0 млн ₽` КО-only, гарантии = 0; моя роль — председатель комитета (2-й срок, 8 лет; не CFO и не глава) | [Кейс MD](cases/k5-budget-product/K5_po_case.md) · [PDF](cases/k5-budget-product/K5_po_case.pdf) · [PO-рамка MD](cases/k5-budget-product/K5_po_framework.md) · [PDF](cases/k5-budget-product/K5_po_framework.pdf) · 5 CSV + R1–R8 |
 | **[К1 · Операционный контекст](cases/k1-operating-context/)** | Банковский домен (4 контура отделения), стейкхолдеры, контроль качества, поэтапный запуск | Реальные результаты: **20 → 4 FTE** без потери качества, **40/63 → топ-15** за 2 месяца | [MD](cases/k1-operating-context/K1_context.md) |
 
 ### 3. Рабочие продуктовые артефакты
 
-- **[Kaiten: бэклог и спринт «ФитАтлетик 2.0»](artifacts/kaiten-sandbox/)** — декомпозиция `Epic FIT-1 → 12 User Stories & Tasks + чек-листы AC`, приоритизация RICE/MoSCoW, доска Sprint 1 (21/21 SP), диаграмма сгорания и ретроспектива в российском трекере **Kaiten (`kaiten.ru`)** на базе данных кейса К2.
+- **[Kaiten: бэклог и спринт «ФитАтлетик 2.0»](artifacts/kaiten-sandbox/)** — декомпозиция `Epic FIT-1 → 12 User Stories & Tasks + чек-листы AC`, приоритизация RICE/MoSCoW, доска Sprint 1 (21/21 SP), диаграмма сгорания и ретроспектива в российском трекере **Kaiten (`kaiten.ru`)** на базе данных моего кейса К2.
   - [Kaiten_sandbox_FitAtletic.md](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.md) · [Kaiten_sandbox_FitAtletic.pdf](artifacts/kaiten-sandbox/Kaiten_sandbox_FitAtletic.pdf)
   - Схемы: [Доска Sprint 1](artifacts/kaiten-sandbox/board_sprint1_kaiten.png) · [Матрица RICE + MoSCoW](artifacts/kaiten-sandbox/rice_moscow_matrix.png) · [Burndown Sprint 1](artifacts/kaiten-sandbox/burndown_sprint1.png)
   - Таблицы CSV: [kaiten_import_fit_atletic.csv](artifacts/kaiten-sandbox/kaiten_import_fit_atletic.csv) · [prioritization_rice_moscow.csv](artifacts/kaiten-sandbox/prioritization_rice_moscow.csv) · [burndown_sprint1.csv](artifacts/kaiten-sandbox/burndown_sprint1.csv)
@@ -40,11 +41,11 @@
   - [Product_Strategy_Roadmap_SME.md](artifacts/product-strategy-roadmap/Product_Strategy_Roadmap_SME.md) · [Product_Strategy_Roadmap_SME.pdf](artifacts/product-strategy-roadmap/Product_Strategy_Roadmap_SME.pdf)
   - Схемы: [Дерево стратегии и OKR](artifacts/product-strategy-roadmap/strategy_house_okr.png) · [Roadmap Q1–Q4](artifacts/product-strategy-roadmap/roadmap_q1_q4.png) · [Матрица стейкхолдеров и RACI](artifacts/product-strategy-roadmap/stakeholder_matrix_raci.png)
   - Таблицы CSV: [okr_matrix.csv](artifacts/product-strategy-roadmap/okr_matrix.csv) · [roadmap_initiatives.csv](artifacts/product-strategy-roadmap/roadmap_initiatives.csv) · [stakeholder_raci.csv](artifacts/product-strategy-roadmap/stakeholder_raci.csv)
-- **[Дизайн A/B-экспериментов и аналитика (РКО МСБ, «Банк N»)](artifacts/experiment-ab-analytics/)** — расчёт размера выборки (α = 0.05, мощность 80%/90%), воспроизводимый расчёт на Python (`seed = 42`, только стандартная библиотека) для 3 экспериментов (2 раскатки + 1 откат при просадке основного шага), 3 SQL-запроса (SRM, ITT Primary + Guardrails, инкрементальная маржа) и регламент принятия решений.
+- **[Дизайн A/B-экспериментов и аналитика (РКО МСБ, «Банк N»)](artifacts/experiment-ab-analytics/)** *(SYNTHETIC — метод-демо)* — расчёт размера выборки (α = 0.05, мощность 80%/90%), воспроизводимый расчёт на Python (`seed = 42`, только стандартная библиотека) для 3 экспериментов (2 раскатки + 1 откат при просадке основного шага), 3 SQL-запроса (SRM, ITT Primary + Guardrails, инкрементальная маржа) и регламент принятия решений.
   - [AB_Experiment_Design_Fintech.md](artifacts/experiment-ab-analytics/AB_Experiment_Design_Fintech.md) · [AB_Experiment_Design_Fintech.pdf](artifacts/experiment-ab-analytics/AB_Experiment_Design_Fintech.pdf)
   - Код и SQL: [ab_sample_size_and_eval.py](artifacts/experiment-ab-analytics/ab_sample_size_and_eval.py) · [ab_experiment_analysis.sql](artifacts/experiment-ab-analytics/ab_experiment_analysis.sql) · [ab_experiments_design.csv](artifacts/experiment-ab-analytics/ab_experiments_design.csv) · [ab_synthetic_results.csv](artifacts/experiment-ab-analytics/ab_synthetic_results.csv)
   - Графики: [Кривые выборки](artifacts/experiment-ab-analytics/ab_sample_size_curves.png) · [95% доверительные интервалы](artifacts/experiment-ab-analytics/ab_lift_confidence_intervals.png) · [Протокол Ship / Iterate / Rollback](artifacts/experiment-ab-analytics/ab_decision_framework.png)
-- **[Product Discovery: CustDev, JTBD, OST и карта допущений (РКО МСБ, «Банк N»)](artifacts/discovery-custdev-interviews/)** — этап исследования до постановки в разработку: гайд глубинного интервью (*The Mom Test*), карта сил перехода JTBD (`Push / Pull / Anxiety / Habit`), дерево возможностей и решений (OST, 4 возможности → 8 решений), матрица допущений (10 гипотез V/U/F/B + 4 приоритетные проверки) и шаблон кодирования 12 интервью.
+- **[Product Discovery: CustDev, JTBD, OST и карта допущений (РКО МСБ, «Банк N»)](artifacts/discovery-custdev-interviews/)** *(SYNTHETIC — метод-демо)* — этап исследования до постановки в разработку: гайд глубинного интервью (*The Mom Test*), карта сил перехода JTBD (`Push / Pull / Anxiety / Habit`), дерево возможностей и решений (OST, 4 возможности → 8 решений), матрица допущений (10 гипотез V/U/F/B + 4 приоритетные проверки) и шаблон кодирования 12 интервью.
   - [Product_Discovery_CustDev_SME.md](artifacts/discovery-custdev-interviews/Product_Discovery_CustDev_SME.md) · [Product_Discovery_CustDev_SME.pdf](artifacts/discovery-custdev-interviews/Product_Discovery_CustDev_SME.pdf)
   - Схемы: [Opportunity Solution Tree](artifacts/discovery-custdev-interviews/opportunity_solution_tree.png) · [Силы прогресса JTBD](artifacts/discovery-custdev-interviews/jtbd_forces_diagram.png) · [Матрица допущений](artifacts/discovery-custdev-interviews/assumption_priority_matrix.png)
   - Таблицы CSV: [jtbd_and_ost.csv](artifacts/discovery-custdev-interviews/jtbd_and_ost.csv) · [assumption_tests.csv](artifacts/discovery-custdev-interviews/assumption_tests.csv) · [custdev_synthetic_synthesis.csv](artifacts/discovery-custdev-interviews/custdev_synthetic_synthesis.csv)
@@ -53,8 +54,8 @@
 
 | Уровень | Навыки |
 |---|---|
-| **Продвинутый** | Управление продуктом (PO/PM), бэклог, User Stories и Acceptance Criteria, приоритизация RICE/MoSCoW, Roadmap, CJM (AS-IS → TO-BE, BPMN 2.0), unit-экономика (LTV/CAC), тарифное моделирование, управление стейкхолдерами, реестр рисков (RAID), контроль качества по измеримым критериям, системный анализ, MS Excel |
-| **Средний** | SQL (JOIN, агрегации, оконные функции), Python (обработка данных), Kaiten / Jira / Confluence (Epic → Story → Sprint), Miro, draw.io, Agile / Scrum / Waterfall / Hybrid, AI/LLM (Qwen, GigaChat) — постановка задач и проверка результата |
+| **Продвинутый** | Управление продуктом (PO/PM), Financial Product Ownership, бюджетирование и контроль исполнения, бэклог, User Stories и Acceptance Criteria, приоритизация RICE/MoSCoW, Roadmap, CJM (AS-IS → TO-BE, BPMN 2.0), unit-экономика (LTV/CAC), тарифное моделирование, управление стейкхолдерами, реестр рисков (RAID), контроль качества по измеримым критериям, системный анализ, MS Excel |
+| **Средний** | SQL (JOIN, агрегации, оконные функции), Python (обработка данных), Kaiten / Jira / Confluence (Epic → Story → Sprint), Miro, draw.io, Agile / Scrum / Waterfall / Hybrid, AI/LLM (Qwen, GigaChat) — как прикладной инструмент для постановки задач и проверки результата |
 | **Базовый** | Power BI / дашборды, A/B-тестирование (в плане развития), CAPEX / OPEX, SDLC / UAT |
 
 *Сертификаты не заявляются.*
@@ -64,13 +65,14 @@
 ```bash
 cd tools
 npm install
-npm run build   # собирает все 8 PDF (K2, K3, K4, Kaiten, PRD, Strategy, A/B, Discovery)
+npm run build   # собирает все 10 PDF (K2, K3, K4, K5 case/framework, Kaiten, PRD, Strategy, A/B, Discovery)
 ```
 
-## Происхождение данных
+## Происхождение данных и дисклеймер
 
-- **К1:** карьерные результаты (`20 → 4 FTE`, `40/63 → топ-15 за 2 месяца`) реальные; процессные расчёты выполнены на модельных данных; название банка не публикуется.
-- **К2:** реальный бизнес владельца (ИП, Новокубанск); бюджет, выручка, себестоимость и загрузка — фактические данные владельца; финотчётность и ИНН не раскрываются; расчёт LTV/CAC выполнен по модельным допущениям.
-- **К3:** модельные журналы обслуживания (2 дня, 52 талона); расчётный эффект `~2–2,5 ч/день` и ROI даны до пилота, внедрение не проводилось.
-- **К4:** фактический прогон v1.4 от 24.12 (`сет40 49.88/50`, `мусор 10/10`, `0 критических ошибок`); база знаний синтетическая («Заречный»); MVP принят с ограничениями (слепая проверка владельцем не проводилась, формальный гейт-PASS не заявлен).
-- **Рабочие артефакты МСБ («Банк N»):** `fintech-prd-rko`, `product-strategy-roadmap`, `experiment-ab-analytics` (`seed = 42`) и `discovery-custdev-interviews` выполнены на модельных данных для вымышленного банка без привязки к реальным организациям и клиентам; карточки интервью в `custdev_synthetic_synthesis.csv` показывают формат кодирования гипотез.
+- **К1:** мои реальные карьерные результаты (`20 → 4 FTE`, `40/63 → топ-15 за 2 месяца`); процессные расчёты выполнены на модельных данных; название банка и внутренние документы не публикуются.
+- **К2:** мой реальный бизнес (ИП, Новокубанск); бюджет, выручка, себестоимость и загрузка — мои фактические данные; финотчётность и ИНН не раскрываются; расчёт LTV/CAC выполнен по модельным допущениям.
+- **К3:** модельные журналы обслуживания (2 дня, 52 талона), откалиброванные по моим экспертным оценкам; расчётный эффект `~2–2,5 ч/день` и ROI даны до пилота, внедрение не проводилось.
+- **К4:** фактический прогон v1.4 от 24.12 (`сет40 49.88/50`, `мусор 10/10`, `0 критических ошибок`); банк анонимен, база знаний синтетическая («Заречный»); MVP принят мной с ограничениями (моя слепая проверка не проводилась, формальный гейт-PASS не заявлен).
+- **К5:** исключительно публичные данные бюджета Новокубанского городского поселения (проект решения-2027 + приложения 1–11, пояснительная записка, бюджетная роспись и решения сессий 2026 года, отчёт 2025 года); внутренние документы не публикуются. Моя роль — председатель комитета по бюджету и налогам (2-й срок, 8 лет), владелец финансового продукта в представительном и контрольном контуре (контроль в финальной редакции), **не CFO и не глава администрации**. Эффективность показана через документированные бюджетные решения; реестр несводок R1–R8 отражает надзорную работу комитета.
+- **Рабочие артефакты МСБ («Банк N») — модельные и синтетические (SYNTHETIC):** `fintech-prd-rko`, `product-strategy-roadmap`, `experiment-ab-analytics` (`seed = 42`, **синтетика / метод-демо**) и `discovery-custdev-interviews` (**синтетика / метод-демо**) выполнены на модельных данных для вымышленного банка без привязки к реальным организациям и клиентам и **не заявляются как реальный продуктовый опыт**; карточки интервью в `custdev_synthetic_synthesis.csv` показывают формат кодирования гипотез.
