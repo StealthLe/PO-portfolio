@@ -2,7 +2,7 @@
 
 `md2pdf.mjs` — генератор PDF из Markdown (адаптирован из `PM-portfolio/tools/md2pdf.mjs`).
 
-Поддерживает: H1/H2/H3, параграфы, списки, таблицы, callout (`>`), **bold**, автоссылки (`https://...`, `github.com/...`), изображения `![подпись](file.png)`, разрыв страницы `<!-- pagebreak -->`, front matter (`kicker`/`subtitle`).
+Поддерживает: H1/H2/H3, параграфы, списки, таблицы, callout (>), **bold**, автоссылки (`https://...`, `github.com/...`), изображения `![подпись](file.png)`, разрыв страницы `<!-- pagebreak -->`, front matter (`kicker`/`subtitle`).
 
 ```bash
 cd tools
@@ -24,4 +24,4 @@ npm run build:ab        # только artifacts/experiment-ab-analytics/AB_Expe
 npm run build:discovery # только artifacts/discovery-custdev-interviews/Product_Discovery_CustDev_SME.pdf
 ```
 
-Шрифты: DejaVu Sans (пакет `dejavu-fonts-ttf`) — полная поддержка кириллицы и символов `₽`, `→`, `≤`, `≥`.
+Шрифты: DejaVu Sans (пакет `dejavu-fonts-ttf`) — полная поддержка кириллицы и символов ₽, →, ≤, ≥.
